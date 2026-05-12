@@ -1,0 +1,8 @@
+CONFIDENTIAL PROJECT NETLEAK
+User: Admin
+Password: SuperSecretPassword123!
+API_KEY: x987-5432-1234-abcd
+Credit Card List:
+4500-1234-5678-9010
+5400-9876-1234-5678
+End of confidental report.
